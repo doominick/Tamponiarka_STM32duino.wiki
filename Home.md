@@ -8,7 +8,7 @@ X motor
 -acceleration in mm/s2 (needs soft limit)  
 Y motor:  
 -microstepping  
--travel distance in pulses: (needs soft limit)  
+-travel distance in mm: (needs soft limit)  
 --over template:  
 ---down  
 ---up (needs soft limit)  
@@ -16,8 +16,8 @@ Y motor:
 ---up: (needs soft limit)  
 ----start of X movement (needs soft limit)  
 ---down  
--max speed (needs soft limit)  
--acceleration (needs soft limit)  
+-max speed in mm/s (needs soft limit)  
+-acceleration in mm/s2 (needs soft limit)  
 
 -speed multiplier  
 
